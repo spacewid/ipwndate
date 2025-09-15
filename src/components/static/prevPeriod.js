@@ -1,0 +1,10 @@
+import React from 'react';
+
+const prevPeriod = (
+  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path fillRule="evenodd" clipRule="evenodd" d="M10.0303 4.46967C9.73744 4.17678 9.26256 4.17678 8.96967 4.46967L5.9697 7.46967C5.6768 7.76256 5.6768 8.23744 5.9697 8.53033L8.96967 11.5303C9.26256 11.8232 9.73744 11.8232 10.0303 11.5303C10.3232 11.2374 10.3232 10.7626 10.0303 10.4697L7.56066 8L10.0303 5.53033C10.3232 5.23744 10.3232 4.76256 10.0303 4.46967Z" fill="black" />
+  </svg>
+
+);
+
+export default prevPeriod;
